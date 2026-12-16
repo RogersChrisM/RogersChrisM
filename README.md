@@ -16,4 +16,4 @@ analytics and data science after graduation (December 2026).
   workflow automation and script management utilities
 
 ## 📫 Connect
-[LinkedIn](https://www.linkedin.com/in/christopher-rogers-539813143)
+[LinkedIn](https://www.linkedin.com/in/cmrogers-phd/)
