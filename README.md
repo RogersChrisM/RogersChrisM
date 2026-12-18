@@ -1,13 +1,12 @@
-# Christopher M. Rogers
-**PhD Candidate | Genomics & Data Science | Python · BASH**
+# Christopher M. Rogers, PhD
+** Genomics & Data Science | Python · BASH**
 
-6th-year PhD candidate in Biomedical Sciences at UTHSC, conducting 
-dissertation research at St. Jude Children's Research Hospital. 
-Self-taught programmer building computational tools for large-scale 
-NGS data analysis.
+PhD earned in in Biomedical Sciences (Genetics, Genomics and Informatics 
+Specialization) at UTHSC, dissertation research conducted at St. Jude 
+Children's Research Hospital. Self-taught programmer building 
+computational tools for large-scale NGS data analysis.
 
-Currently pursuing PMP certification. Targeting roles in defense 
-analytics and data science after graduation (December 2026).
+Currently Targeting roles in defense analytics and data science.
 
 ## 🔧 Projects
 - [HATkit](https://github.com/RogersChrisM/HATKit) — Python toolkit 
