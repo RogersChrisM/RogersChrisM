@@ -1,5 +1,5 @@
 # Christopher M. Rogers, PhD
-** Genomics & Data Science | Python · BASH**
+**Genomics & Data Science | Python · BASH**
 
 PhD earned in in Biomedical Sciences (Genetics, Genomics and Informatics 
 Specialization) at UTHSC, dissertation research conducted at St. Jude 
